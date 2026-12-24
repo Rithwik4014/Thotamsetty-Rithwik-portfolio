@@ -33,7 +33,7 @@ function Hero() {
               <ArrowDown size={18} aria-hidden="true" />
             </a>
             <a
-              href="https://drive.google.com/uc?export=download&id=19XofuK-rMheJAFzo9IkmUVp3TbH0LuUo"
+              href="https://drive.google.com/uc?export=download&id=1EBbpTLQB50wKdJJr-5jtSiAWsY61TnM4"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-secondary"
