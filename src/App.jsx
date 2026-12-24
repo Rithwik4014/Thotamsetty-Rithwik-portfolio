@@ -12,12 +12,15 @@ import Achievements from './components/Achievements';
 function App() {
   return (
     <div className="app-container">
-      <div className="ambient-blob blob-1"></div>
-      <div className="ambient-blob blob-2"></div>
-      <div className="ambient-blob blob-3"></div>
-      
+      <a href="#main-content" className="skip-link">
+        Skip to main content
+      </a>
+      <div className="ambient-blob blob-1" aria-hidden="true"></div>
+      <div className="ambient-blob blob-2" aria-hidden="true"></div>
+      <div className="ambient-blob blob-3" aria-hidden="true"></div>
+
       <Navbar />
-      <main>
+      <main id="main-content">
         <Hero />
         <About />
         <Skills />
@@ -25,8 +28,8 @@ function App() {
         <Achievements />
         <Certifications />
         <Experience />
-        <Contact />
       </main>
+      <Contact />
     </div>
   );
 }
